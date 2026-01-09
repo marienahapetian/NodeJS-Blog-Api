@@ -22,5 +22,11 @@
     "postId": 3,
     "author": "Grace",
     "content": "Est-ce que tu feras un article sur les routeurs ?"
+  },
+  {
+    "id": 5,
+    "author": "Mari",
+    "content": "Est-ce que tu feras un article sur les routeurs ?",
+    "postId": 1
   }
 ]
